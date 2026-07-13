@@ -1,0 +1,3 @@
+[workspace]
+members = ["lockwire", "lockwire-tls"]
+resolver = "2"

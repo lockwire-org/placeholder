@@ -1,0 +1,7 @@
+[package]
+name = "lockwire"
+version = "0.0.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Reserved name for the LockWire framework. Placeholder v0.0.0; real releases to follow."
+repository = "https://github.com/lockwire-org/placeholder"
